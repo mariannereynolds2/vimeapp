@@ -1,0 +1,2 @@
+# VIME 0.1 Alpha
+Local-first web prototype. Enable GitHub Pages from main / root. No authentication, native alarms, or activity detection. Do not rely on reminders for critical tasks. Browser data is unencrypted. Device testing pending.
